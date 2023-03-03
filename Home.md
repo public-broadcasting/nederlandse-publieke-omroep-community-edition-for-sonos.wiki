@@ -101,11 +101,11 @@ You will notice that you now have an additional music service to choose from.
 
 - Test if the affected radio station is playable via the usual search and browse function.
   
-  - If via search/browse the playback was **successful**, then repalce the affected station from your alarm with a station from an <a href="https://support.sonos.com/services" target="_blank">official service</a>.
+  - If via search/browse the playback was **successful**, then replace the affected station from your alarm with a station from an <a href="https://support.sonos.com/services" target="_blank">official service</a>.
     
     - If the alarm works with a station from an <a href="https://support.sonos.com/services" target="_blank">official service</a>, retry by adjusting the alarm with the desired station.
     
-    - If the alarm still fails, then you are expercing an issue that is not based on the Nederlandse Publieke Omroep (Community Edition). In this case get in touch with the <a href="https://en.community.sonos.com/search?q=alarm%20chime" target="_blank">Sonos Community</a> in order to get help.
+    - If the alarm still fails, then you are experiencing an issue that is not based on the Nederlandse Publieke Omroep (Community Edition). In this case get in touch with the <a href="https://en.community.sonos.com/search?q=alarm%20chime" target="_blank">Sonos Community</a> in order to get help.
   
   - If via search/browse the playback was **<u>not</u>** **successful**, please report it through this <a href="https://github.com/public-broadcasting/nederlandse-publieke-omroep-community-edition-for-sonos/issues/new" target="_blank">link</a>.
 
@@ -125,7 +125,7 @@ You will notice that you now have an additional music service to choose from.
 
 #### There are several radio stations missing in Nederlandse Publieke Omroep (Community Edition). Can the missing ones be added?
 
-- Feel free to report missing live station through this <a href="https://github.com/public-broadcasting/nederlandse-publieke-omroep-community-edition-for-sonos/issues/new" target="_blank">link</a> when missing or non-functional. Requests for podcast will not be considered.
+- Feel free to report missing live station through this <a href="https://github.com/public-broadcasting/nederlandse-publieke-omroep-community-edition-for-sonos/issues/new" target="_blank">link</a> when missing or non-functional. Requests for private operate radio stations or podcast will not be considered.
 
 #### Can you assign a service logo to the Nederlandse Publieke Omroep (Community Edition) integration?
 
