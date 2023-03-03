@@ -75,7 +75,7 @@ You will notice that you now have an additional music service to choose from.
 
 <img src="https://raw.githubusercontent.com/public-broadcasting/nederlandse-publieke-omroep-community-edition-for-sonos/main/img/music_service_list.jpg" alt="About My System" width="236" height="483">
 
-<a href="https://support.sonos.com/article/add-a-music-service-to-sonos" target="_blank">Add</a> **BBC Sounds (Community Edition)** as a usual <a href="https://support.sonos.com/article/add-a-music-service-to-sonos" target="_blank">music service</a> to your system.
+<a href="https://support.sonos.com/article/add-a-music-service-to-sonos" target="_blank">Add</a> **NPO (Community Edition)** as a usual <a href="https://support.sonos.com/article/add-a-music-service-to-sonos" target="_blank">music service</a> to your system.
 
 ---
 
